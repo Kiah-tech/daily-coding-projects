@@ -1,5 +1,3 @@
-# daily-coding-projects
-A collection of daily coding projects to strengthen programming, data structures, algorithms, and problem-solving skills
 # Daily Coding Projects 🚀
 
 Welcome to my **Daily Coding Projects** repository!
